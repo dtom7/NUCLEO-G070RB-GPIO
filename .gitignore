@@ -1,0 +1,7 @@
+# --- Build Folders ---
+Debug/
+Release/
+Build/
+# Ignore all hidden files/folders
+.*
+!.gitignore
